@@ -1,0 +1,20 @@
+{
+  "name": "backend-course-2025-7",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+  "start": "node main.js",
+  "dev": "nodemon --inspect=0.0.0.0:9229 main.js"
+    },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.5",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
